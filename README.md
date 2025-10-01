@@ -13,7 +13,7 @@ This is a mobile application designed to provide users with a seamless experienc
 To install the project, clone the repository and run the following commands:
 
 ```bash
-git clone [REPOSITORY_URL]
+git clone https://github.com/vincentleong123/lucahbooking
 cd my-phone-app
 npm install
 ```
